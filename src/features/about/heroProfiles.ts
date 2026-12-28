@@ -20,6 +20,8 @@ const labels = {
     platform: "Plataforma",
     ai: "IA",
     integrations: "Integrações",
+    security: "Segurança",
+    lab: "Laboratório",
   },
   "en-US": {
     focus: "Focus",
@@ -29,6 +31,8 @@ const labels = {
     platform: "Platform",
     ai: "AI",
     integrations: "Integrations",
+    security: "Security",
+    lab: "Lab",
   },
 } as const;
 
@@ -96,6 +100,20 @@ export function getHeroProfiles(language: Language): HeroProfile[] {
   "Digibee iPaaS",
   "Service Bus",
 ];`,
+    },
+    {
+      command: "alex.profile --security",
+      metrics: [
+        { label: t.focus, value: t.security },
+        { label: t.stack, value: "Python" },
+        { label: t.lab, value: "Wazuh" },
+      ],
+      code: `soc_lab = {
+    "siem": "Wazuh",
+    "cases": ["SSH", "phishing"],
+    "triage": "Python",
+    "learning": True,
+}`,
     },
   ];
 }
