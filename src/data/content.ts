@@ -30,8 +30,6 @@ export const portfolioContent: Record<string, PortfolioContent> = {
       name: "Alex Filipe",
       role: "Software Engineer",
       location: "Brasil",
-      headline:
-        "Desenvolvo APIs, integrações e sistemas empresariais com foco em qualidade, manutenção e performance.",
       summary:
         "Sou engenheiro de software com foco em desenvolvimento backend, APIs, integrações de sistemas e aplicações escaláveis. Trabalho principalmente com C#, .NET, bancos relacionais e boas práticas de engenharia, mantendo também experiência em front-end com React e Vue.js.",
       shortIntro:
@@ -229,8 +227,6 @@ export const portfolioContent: Record<string, PortfolioContent> = {
       name: "Alex Filipe",
       role: "Software Engineer",
       location: "Brazil",
-      headline:
-        "I build APIs, integrations, and enterprise systems with a focus on quality, maintainability, and performance.",
       summary:
         "I am a software engineer focused on backend development, APIs, system integrations, and scalable applications. I work mainly with C#, .NET, relational databases, and software engineering best practices, while also bringing front-end experience with React and Vue.js.",
       shortIntro:
