@@ -51,7 +51,6 @@ export type Profile = {
   name: string;
   role: string;
   location: string;
-  headline: string;
   summary: string;
   shortIntro: string;
 };

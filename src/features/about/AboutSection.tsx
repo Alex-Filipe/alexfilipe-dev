@@ -14,7 +14,7 @@ export function AboutSection({ language, profile, socialLinks }: AboutSectionPro
     <section className="hero-section" id="about">
       <div className="hero-content" data-reveal>
         <p className="eyebrow">{profile.role}</p>
-        <h1 className="hero-headline">{profile.headline}</h1>
+        <h1 className="hero-headline">{profile.name}</h1>
         <p className="hero-summary">{profile.summary}</p>
         <p className="hero-summary">{profile.shortIntro}</p>
 
