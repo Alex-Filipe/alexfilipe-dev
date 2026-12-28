@@ -3,6 +3,7 @@ import type { Language } from "../types/portfolio";
 type UiLabels = {
   home: string;
   primaryNav: string;
+  menu: string;
   languageSwitcher: string;
   themeSwitcher: string;
   themeDark: string;
@@ -17,6 +18,7 @@ export const uiLabels: Record<Language, UiLabels> = {
   "pt-BR": {
     home: "Ir para o início",
     primaryNav: "Navegação principal",
+    menu: "Menu",
     languageSwitcher: "Selecionar idioma",
     themeSwitcher: "Selecionar tema",
     themeDark: "Tema escuro",
@@ -28,6 +30,7 @@ export const uiLabels: Record<Language, UiLabels> = {
   "en-US": {
     home: "Go to top",
     primaryNav: "Main navigation",
+    menu: "Menu",
     languageSwitcher: "Select language",
     themeSwitcher: "Select theme",
     themeDark: "Dark theme",
