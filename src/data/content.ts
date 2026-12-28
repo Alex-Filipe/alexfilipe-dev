@@ -29,13 +29,13 @@ export const portfolioContent: Record<string, PortfolioContent> = {
     profile: {
       name: "Alex Filipe",
       role: "Software Engineer",
-      location: "Belo Horizonte, Minas Gerais, Brasil",
+      location: "Brasil",
       headline:
         "Desenvolvo APIs, integrações e sistemas empresariais com foco em qualidade, manutenção e performance.",
       summary:
         "Sou engenheiro de software com foco em desenvolvimento backend, APIs, integrações de sistemas e aplicações escaláveis. Trabalho principalmente com C#, .NET, bancos relacionais e boas práticas de engenharia, mantendo também experiência em front-end com React e Vue.js.",
       shortIntro:
-        "Atuo na evolução de sistemas corporativos, conectando serviços, dados e processos com uma base técnica sólida em .NET, arquitetura de software e integrações.",
+        "Tenho experiência na evolução de sistemas corporativos, conectando serviços, dados e processos com uma base técnica sólida em .NET, arquitetura de software e integrações. No mestrado, estudo Machine Learning e Deep Learning, e estou entrando em cibersegurança (SOC) com um laboratório próprio de triagem de alertas.",
     },
     socialLinks,
     sections: {
@@ -47,9 +47,9 @@ export const portfolioContent: Record<string, PortfolioContent> = {
       },
       projects: {
         eyebrow: "Projetos",
-        title: "Entregas técnicas e cases reais",
+        title: "Projetos e entregas técnicas",
         description:
-          "Projetos e entregas reais — a começar pelo pipeline de CI/CD que publica este site. Novos cases entram conforme forem organizados.",
+          "Do laboratório de segurança ao pipeline de CI/CD que publica este site. Novos projetos entram conforme forem organizados.",
       },
       skills: {
         eyebrow: "Tech stack",
@@ -61,23 +61,23 @@ export const portfolioContent: Record<string, PortfolioContent> = {
         eyebrow: "Formação",
         title: "Base acadêmica e pesquisa",
         description:
-          "Minha formação conecta engenharia de software com pesquisa em IA eficiente e destilação de conhecimento.",
+          "Minha formação conecta engenharia de software com Machine Learning, Deep Learning e pesquisa em IA.",
       },
       contact: {
         eyebrow: "Contato",
         title: "Vamos conversar sobre tecnologia, produto e carreira",
         description:
-          "Estou aberto a conexões profissionais, oportunidades e conversas sobre desenvolvimento de software, backend, integrações e aplicações de IA.",
+          "Estou aberto a conexões profissionais, oportunidades e conversas sobre desenvolvimento de software, backend, integrações, aplicações de IA e cibersegurança.",
       },
     },
     experiences: [
       {
         company: "Rehagro",
         role: "Engenheiro de software",
-        period: "out de 2024 - o momento",
+        period: "out de 2024 - jun de 2026",
         location: "Belo Horizonte, MG · Remoto",
         description:
-          "Atuo no desenvolvimento e evolução de sistemas empresariais, com foco em backend, APIs, integrações e serviços escaláveis usando C# e .NET. No dia a dia, contribuo para soluções que conectam dados, processos e diferentes sistemas corporativos, mantendo atenção à qualidade do código, manutenção e performance.",
+          "Atuei no desenvolvimento e evolução de sistemas empresariais, com foco em backend, APIs, integrações e serviços escaláveis usando C# e .NET. No dia a dia, contribuí para soluções que conectavam dados, processos e diferentes sistemas corporativos, mantendo atenção à qualidade do código, manutenção e performance.",
         highlights: [
           "Desenvolvimento de APIs e serviços em C#/.NET.",
           "Integrações entre sistemas corporativos, filas e Service Bus.",
@@ -114,6 +114,22 @@ export const portfolioContent: Record<string, PortfolioContent> = {
     ],
     projects: [
       {
+        title: "SOC Triage Lab",
+        description:
+          "Laboratório de segurança com investigações simuladas de força bruta em SSH e de phishing, scripts de triagem em Python e regras no Wazuh (SIEM) que detectam uma invasão que as regras padrão não acusaram.",
+        stack: ["Python", "Wazuh", "SIEM", "Docker"],
+        links: [
+          {
+            label: "Repositório",
+            href: "https://github.com/Alex-Filipe/soc-triage-lab",
+          },
+          {
+            label: "Relatório do caso SSH",
+            href: "https://github.com/Alex-Filipe/soc-triage-lab/blob/main/cases/01-ssh-bruteforce/report.md",
+          },
+        ],
+      },
+      {
         title: "CI/CD do portfólio",
         description:
           "Pipeline que testa (lint + build) e publica este site automaticamente a cada push na branch principal, usando GitHub Actions e GitHub Pages.",
@@ -126,18 +142,6 @@ export const portfolioContent: Record<string, PortfolioContent> = {
           {
             label: "Actions",
             href: "https://github.com/Alex-Filipe/alexfilipe-dev/actions",
-          },
-        ],
-      },
-      {
-        title: "grep-find-tool",
-        description:
-          "Ferramenta CLI de busca em arquivos (grep + find) escrita em Go. Pipeline streaming com worker pool, suporte a regex/literal, case-insensitive, com backpressure e memória constante.",
-        stack: ["Go", "CLI", "Regex", "Streaming"],
-        links: [
-          {
-            label: "Repositório",
-            href: "https://github.com/Alex-Filipe/grep-find-tool",
           },
         ],
       },
@@ -176,8 +180,12 @@ export const portfolioContent: Record<string, PortfolioContent> = {
         items: ["Git", "Azure DevOps", "Docker", "SOLID", "Clean Code", "Testes unitários"],
       },
       {
-        title: "Pesquisa",
-        items: ["Destilação de conhecimento", "Visão computacional", "Deep Learning", "Python"],
+        title: "IA e pesquisa",
+        items: ["Python", "Machine Learning", "Deep Learning", "Transformers", "Visão computacional", "Destilação de conhecimento"],
+      },
+      {
+        title: "Segurança e logs",
+        items: ["Wazuh (SIEM)", "Elasticsearch", "Triagem de alertas", "Regras de detecção", "Análise de phishing"],
       },
     ],
     education: [
@@ -186,11 +194,11 @@ export const portfolioContent: Record<string, PortfolioContent> = {
         institution: "Programa de Pós-Graduação em Ciência da Computação (PPGCC)",
         status: "Em andamento",
         description:
-          "Pesquisa em destilação de conhecimento para criar modelos de IA mais eficientes, aplicada à detecção de violência em vídeos de vigilância.",
+          "Formação em Machine Learning e Deep Learning, dos modelos clássicos aos Transformers, com pesquisa em modelos de IA menores e mais rápidos.",
         highlights: [
-          "Destilação de conhecimento (modelo professor → estudante).",
-          "Detecção de violência em vídeos de vigilância.",
-          "Modelos eficientes com menor custo computacional.",
+          "Modelos clássicos de Machine Learning, como KNN, e treinamento de modelos.",
+          "Deep Learning, Transformers e visão computacional.",
+          "Pesquisa em destilação de conhecimento (modelo professor → estudante).",
         ],
       },
       {
@@ -220,13 +228,13 @@ export const portfolioContent: Record<string, PortfolioContent> = {
     profile: {
       name: "Alex Filipe",
       role: "Software Engineer",
-      location: "Belo Horizonte, Minas Gerais, Brazil",
+      location: "Brazil",
       headline:
         "I build APIs, integrations, and enterprise systems with a focus on quality, maintainability, and performance.",
       summary:
         "I am a software engineer focused on backend development, APIs, system integrations, and scalable applications. I work mainly with C#, .NET, relational databases, and software engineering best practices, while also bringing front-end experience with React and Vue.js.",
       shortIntro:
-        "My work connects services, data, and business processes through a solid foundation in .NET, software architecture, and system integrations.",
+        "I have experience evolving enterprise systems, connecting services, data, and business processes through a solid foundation in .NET, software architecture, and system integrations. In my master's I study Machine Learning and Deep Learning, and I am getting into cybersecurity (SOC) with my own alert triage lab.",
     },
     socialLinks,
     sections: {
@@ -238,9 +246,9 @@ export const portfolioContent: Record<string, PortfolioContent> = {
       },
       projects: {
         eyebrow: "Projects",
-        title: "Real technical work and case studies",
+        title: "Projects and technical work",
         description:
-          "Real projects and deliverables — starting with the CI/CD pipeline that ships this site. More case studies as they get organized.",
+          "From a security lab to the CI/CD pipeline that ships this site. More projects as they get organized.",
       },
       skills: {
         eyebrow: "Tech stack",
@@ -252,23 +260,23 @@ export const portfolioContent: Record<string, PortfolioContent> = {
         eyebrow: "Education",
         title: "Academic background and research",
         description:
-          "My background connects software engineering with research in efficient AI and knowledge distillation.",
+          "My background connects software engineering with Machine Learning, Deep Learning, and AI research.",
       },
       contact: {
         eyebrow: "Contact",
         title: "Let's talk about technology, product, and career",
         description:
-          "I am open to professional connections, opportunities, and conversations about software development, backend engineering, integrations, and AI applications.",
+          "I am open to professional connections, opportunities, and conversations about software development, backend engineering, integrations, AI applications, and cybersecurity.",
       },
     },
     experiences: [
       {
         company: "Rehagro",
         role: "Software Engineer",
-        period: "Oct 2024 - Present",
+        period: "Oct 2024 - Jun 2026",
         location: "Belo Horizonte, MG · Remote",
         description:
-          "I work on the development and evolution of enterprise systems, focusing on backend engineering, APIs, integrations, and scalable services with C# and .NET. My daily work connects data, processes, and different corporate systems while keeping attention on code quality, maintainability, and performance.",
+          "I worked on the development and evolution of enterprise systems, focusing on backend engineering, APIs, integrations, and scalable services with C# and .NET. My daily work connected data, processes, and different corporate systems while keeping attention on code quality, maintainability, and performance.",
         highlights: [
           "Development of APIs and services with C#/.NET.",
           "Integrations between enterprise systems, queues, and Service Bus.",
@@ -305,6 +313,22 @@ export const portfolioContent: Record<string, PortfolioContent> = {
     ],
     projects: [
       {
+        title: "SOC Triage Lab",
+        description:
+          "Security lab with simulated SSH brute-force and phishing investigations, triage scripts in Python, and Wazuh (SIEM) rules that catch an intrusion the default ones missed.",
+        stack: ["Python", "Wazuh", "SIEM", "Docker"],
+        links: [
+          {
+            label: "Repository",
+            href: "https://github.com/Alex-Filipe/soc-triage-lab",
+          },
+          {
+            label: "SSH case report (PT-BR)",
+            href: "https://github.com/Alex-Filipe/soc-triage-lab/blob/main/cases/01-ssh-bruteforce/report.md",
+          },
+        ],
+      },
+      {
         title: "Portfolio CI/CD",
         description:
           "Pipeline that tests (lint + build) and publishes this site automatically on every push to the main branch, using GitHub Actions and GitHub Pages.",
@@ -317,18 +341,6 @@ export const portfolioContent: Record<string, PortfolioContent> = {
           {
             label: "Actions",
             href: "https://github.com/Alex-Filipe/alexfilipe-dev/actions",
-          },
-        ],
-      },
-      {
-        title: "grep-find-tool",
-        description:
-          "CLI file search tool (grep + find) written in Go. Streaming pipeline with worker pool, regex/literal support, case-insensitive, with backpressure and constant memory usage.",
-        stack: ["Go", "CLI", "Regex", "Streaming"],
-        links: [
-          {
-            label: "Repository",
-            href: "https://github.com/Alex-Filipe/grep-find-tool",
           },
         ],
       },
@@ -367,8 +379,12 @@ export const portfolioContent: Record<string, PortfolioContent> = {
         items: ["Git", "Azure DevOps", "Docker", "SOLID", "Clean Code", "Unit testing"],
       },
       {
-        title: "Research",
-        items: ["Knowledge distillation", "Computer vision", "Deep Learning", "Python"],
+        title: "AI & research",
+        items: ["Python", "Machine Learning", "Deep Learning", "Transformers", "Computer vision", "Knowledge distillation"],
+      },
+      {
+        title: "Security & logs",
+        items: ["Wazuh (SIEM)", "Elasticsearch", "Alert triage", "Detection rules", "Phishing analysis"],
       },
     ],
     education: [
@@ -377,11 +393,11 @@ export const portfolioContent: Record<string, PortfolioContent> = {
         institution: "Graduate Program in Computer Science (PPGCC)",
         status: "In progress",
         description:
-          "Research on knowledge distillation to build more efficient AI models, applied to violence detection in surveillance videos.",
+          "Studies in Machine Learning and Deep Learning, from classic models to Transformers, with research on smaller and faster AI models.",
         highlights: [
-          "Knowledge distillation (teacher → student models).",
-          "Violence detection in surveillance video.",
-          "Efficient models with lower computational cost.",
+          "Classic Machine Learning models, such as KNN, and model training.",
+          "Deep Learning, Transformers, and computer vision.",
+          "Research on knowledge distillation (teacher → student models).",
         ],
       },
       {
